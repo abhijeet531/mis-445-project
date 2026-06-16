@@ -1,0 +1,170 @@
+/* ==========================================
+   GLOBAL STYLES & GOOGLE FONTS IMPORT
+   ========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif; /* Font 1: For Body Text */
+    background-color: #f4f7f6;
+    color: #333333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif; /* Font 2: For Headings */
+    color: #1a4d4a;
+    margin-bottom: 15px;
+}
+
+/* ==========================================
+   NAVIGATION BAR STYLING
+   ========================================== */
+.navbar {
+    background-color: #1a4d4a;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ff9f43;
+}
+
+/* ==========================================
+   MAIN CONTENT CONTAINER
+   ========================================== */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.content-p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* Image styling defaults */
+.page-img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* External Link Button styling */
+.ext-link {
+    display: inline-block;
+    background-color: #ff9f43;
+    color: #ffffff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.ext-link:hover {
+    background-color: #e08528;
+}
+
+/* ==========================================
+   REQUIREMENT 8: GRID LAYOUT (Destinations Page)
+   ========================================== */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.grid-item {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* ==========================================
+   REQUIREMENT 8: FLEXBOX LAYOUT (Packages Page)
+   ========================================== */
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.flex-card {
+    flex: 1 1 calc(48% - 10px);
+    background-color: #fdfdfd;
+    border-top: 4px solid #1a4d4a;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.flex-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* Footer Section */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1a4d4a;
+    color: white;
+    margin-top: 40px;
+}
